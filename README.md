@@ -56,17 +56,17 @@ Built with **React 18**, **Vite 5**, and **Tailwind CSS 3**, the application pro
 
 ## ✨ Features
 
-- Responsive hero layout for mobile, tablet, and desktop screens
-- Large strawberry artwork with custom image-shadow styling
-- Desktop navigation for Home, Where to find, and Contact
-- Toggleable hamburger menu with a vertical social sidebar
-- Facebook, Instagram, and LinkedIn icon links
-- AOS-powered fade, rise, zoom, and staggered entrance animations
-- Tailwind CSS gradients, spacing, typography, breakpoints, and shadows
-- Oversized “BERRIES” background lettering
-- Rounded hero card presentation on medium and larger screens
-- Local image assets without API or backend dependencies
-- Lightweight React components with reusable interface sections
+- 📱 Responsive hero layout for mobile, tablet, and desktop screens
+- 🍓 Large strawberry artwork with custom image-shadow styling
+- 🧭 Desktop navigation for Home, Where to find, and Contact
+- 🍔 Toggleable hamburger menu with a vertical social sidebar
+- 🌐 Facebook, Instagram, and LinkedIn icon links
+- ✨ AOS-powered fade, rise, zoom, and staggered entrance animations
+- 🎨 Tailwind CSS gradients, spacing, typography, breakpoints, and shadows
+- 🔤 Oversized “BERRIES” background lettering
+- 🖥️ Rounded hero card presentation on medium and larger screens
+- 🖼️ Local image assets without API or backend dependencies
+- 🧩 Lightweight React components with reusable interface sections
 
 ## 🛠️ Tech Stack
 

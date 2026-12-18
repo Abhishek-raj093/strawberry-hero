@@ -1,4 +1,4 @@
-# 🚀 Strawberries Hero
+# 🍓 Strawberries Hero
 
 <p align="center">
 <img src="public/Hero.png" alt="Strawberries hero page screenshot" />

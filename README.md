@@ -18,12 +18,19 @@ The interface combines a desktop navigation menu, animated hero content, a promi
 
 ## ✨ Features
 
-- Responsive hero layout for desktop and mobile screens
-- AOS scroll and entrance animations
-- Toggleable hamburger sidebar with social icons
-- Tailwind CSS utility styling
-- Strawberry artwork and gradient-based visual design
-- React icon components
+- Responsive hero layout that adapts from compact mobile screens to widescreen desktop displays
+- Multi-column desktop composition with separate content, artwork, and decorative background areas
+- A prominent “Strawberries” brand heading with an oversized uppercase backdrop
+- Numbered introductory content with a headline, supporting description, and “Shop Now” call-to-action button
+- AOS-powered fade, rise, zoom, and staggered entrance animations with configurable delays
+- Desktop navigation menu containing Home, Where to find, and Contact links
+- Hamburger menu interaction that toggles a vertical social sidebar
+- Social sidebar with Facebook, Instagram, and LinkedIn icons
+- Tailwind CSS gradients, spacing, typography, shadows, and responsive breakpoints
+- Custom image-drop and text-shadow utilities for a dimensional visual effect
+- Locally bundled strawberry artwork for fast rendering without a separate image service
+- React icon components for lightweight, scalable interface graphics
+- Centered, rounded hero presentation on medium and larger screens
 
 ## 🛠️ Tech Stack
 

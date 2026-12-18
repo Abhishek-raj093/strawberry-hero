@@ -4,7 +4,7 @@ A responsive fruit-themed hero page built with React, Vite, and Tailwind CSS. Th
 
 ![Strawberries hero page preview](public/Hero.png)
 
-## Features
+## ✨ Features
 
 - Responsive hero layout for desktop and mobile screens
 - AOS scroll and entrance animations
@@ -13,7 +13,7 @@ A responsive fruit-themed hero page built with React, Vite, and Tailwind CSS. Th
 - Strawberry artwork and gradient-based visual design
 - React icon components
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - [React](https://react.dev/)
 - [Vite](https://vite.dev/)
@@ -21,20 +21,20 @@ A responsive fruit-themed hero page built with React, Vite, and Tailwind CSS. Th
 - [AOS](https://michalsnik.github.io/aos/)
 - [React Icons](https://react-icons.github.io/react-icons/)
 
-## Getting Started
+## 🚀 Getting Started
 
-### Prerequisites
+### 📋 Prerequisites
 
 - Node.js 18 or newer
 - npm
 
-### Installation
+### 📦 Installation
 
 ```bash
 npm install
 ```
 
-### Development Server
+### 💻 Development Server
 
 ```bash
 npm run dev
@@ -42,7 +42,7 @@ npm run dev
 
 Open the local address printed by Vite in your browser.
 
-### Production Build
+### 🏗️ Production Build
 
 ```bash
 npm run build
@@ -50,19 +50,19 @@ npm run build
 
 The optimized build is written to `dist/`.
 
-### Preview the Production Build
+### 👀 Preview the Production Build
 
 ```bash
 npm run preview
 ```
 
-### Lint
+### 🔍 Lint
 
 ```bash
 npm run lint
 ```
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 strawberry-hero/
@@ -82,7 +82,7 @@ strawberry-hero/
 └── vite.config.js
 ```
 
-## Customization
+## 🎨 Customization
 
 - Update hero copy and the call-to-action in `src/component/Hero.jsx`.
 - Change navigation items in `src/component/Navbar.jsx`.

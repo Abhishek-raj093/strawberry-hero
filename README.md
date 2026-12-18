@@ -1,8 +1,20 @@
 # 🍓 Strawberries Hero 🍓
 
-A responsive fruit-themed hero page built with React, Vite, and Tailwind CSS. The page features a bold strawberry illustration, animated content, a desktop navigation bar, and a toggleable social sidebar.
+A responsive, fruit-themed landing page hero built with React, Vite, and Tailwind CSS. The project showcases a bold red and dark-red visual theme, an oversized strawberry illustration, and a clean, promotional layout inspired by modern beverage and fresh-fruit websites.
+
+The interface combines a desktop navigation menu, animated hero content, a prominent call-to-action button, and a hamburger-controlled social sidebar. AOS is used to add smooth entrance animations, while React Icons provides the menu and social branding elements.
 
 ![Strawberries hero page preview](public/Hero.png)
+
+## 🧾 Project Summary
+
+- **Purpose:** Demonstrate a polished, responsive fruit marketing hero page.
+- **Primary layout:** A full-screen hero card with text, strawberry artwork, and oversized background lettering.
+- **Navigation:** Desktop links for Home, Where to find, and Contact.
+- **Interaction:** The hamburger menu opens a vertical sidebar containing Facebook, Instagram, and LinkedIn icons.
+- **Animation:** Fade, zoom, and staggered entrance effects enhance the visual presentation.
+- **Responsive behavior:** Tailwind breakpoints reorganize the content across mobile, tablet, and desktop sizes.
+- **Build workflow:** Vite provides fast development and optimized production builds.
 
 ## ✨ Features
 

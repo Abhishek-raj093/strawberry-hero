@@ -1,4 +1,4 @@
-# Strawberries Hero
+# 🍓 Strawberries Hero 🍓
 
 A responsive fruit-themed hero page built with React, Vite, and Tailwind CSS. The page features a bold strawberry illustration, animated content, a desktop navigation bar, and a toggleable social sidebar.
 
